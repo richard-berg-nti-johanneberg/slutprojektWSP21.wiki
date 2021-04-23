@@ -22,3 +22,6 @@ Idag har jag äntligen lyckats lösa koden för mina många till många tabeller
 
 ## Lek 8 
 Idag har jag jobbat med att loopa ut mina övningar inuti mina program. Har haft stora problem med det eftersom mitt första försök innebar att jag skickade samma variabel för program_idet för att plocka ut dess övningar. Det visade sig snabbt vara svårt eftersom så fort resultatet innehöll flera variabler så blev det error. Nästa gång skall jag försöka fixa detta. Dessvärre tappade vi 1h till att Daniel skulle prata om TE4.
+
+## Lek 9 
+Idag var vi i skolan. Har jobbat på bra, lyckades lösa ett problem med inner joins. hade problemet att jag sa till databasen att plocka upp en column från en tabell, problemet var att de två tabellerna jag inner joinade innehöll en column med samma namn. Lyckades lösa det genom att specifiera en gång till i min inner join. Har påbörjat förflyttnad av kod från app.rb till model.rb, det har gått bra. Har också börjat ändra variabel namn i app.rb. T.ex. ändrat i från allmänna namn som t.ex. "result" till "programnamn" för att göra det mer tydligt vad som händer i koden. Nästa lektion ska jag ha flyttat allt från app.rb till model.rb som jag kan. (ska hinna med detta tills söndag då det är inlämning är sista lektionen innan slut inlämningen).
